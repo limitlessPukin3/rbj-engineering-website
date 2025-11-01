@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/rbj-engineering-website/static/css/main.deb3c1bf.css",
+    "main.js": "/rbj-engineering-website/static/js/main.25d5ea0a.js",
+    "static/js/488.273886f3.chunk.js": "/rbj-engineering-website/static/js/488.273886f3.chunk.js",
+    "index.html": "/rbj-engineering-website/index.html",
+    "main.deb3c1bf.css.map": "/rbj-engineering-website/static/css/main.deb3c1bf.css.map",
+    "main.25d5ea0a.js.map": "/rbj-engineering-website/static/js/main.25d5ea0a.js.map",
+    "488.273886f3.chunk.js.map": "/rbj-engineering-website/static/js/488.273886f3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.deb3c1bf.css",
+    "static/js/main.25d5ea0a.js"
+  ]
+}
